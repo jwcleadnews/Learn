@@ -1,0 +1,9 @@
+# 忽略数据集和模型文件
+*.pth
+*.h5
+*.tar.gz
+*.zip
+dataset*/
+*.ipynb_checkpoints/
+.idea/
+__pycache__/
